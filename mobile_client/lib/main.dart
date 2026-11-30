@@ -43,7 +43,8 @@ class _ItemsScreenState extends State<ItemsScreen> {
   }
 
   void _refresh() {
-    if (mounted) setState(() => _future = api.getItems());
+    // Block body: an arrow body would return the Future to setState (debug assertion).
+    if (mounted) setState(() { _future = api.getItems(); });
   }
 
   Future<void> _addItem() async {
