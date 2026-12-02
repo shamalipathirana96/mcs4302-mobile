@@ -235,3 +235,7 @@ async def clear_job_log():
 # Week 6 endpoints
 from week6 import router as week6_router
 app.include_router(week6_router)
+
+# Week 7 endpoints
+from week7 import router as week7_router
+app.include_router(week7_router)
