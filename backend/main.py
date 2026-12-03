@@ -239,3 +239,11 @@ app.include_router(week6_router)
 # Week 7 endpoints
 from week7 import router as week7_router
 app.include_router(week7_router)
+
+# Week 8 endpoints
+from week8 import router as week8_router
+app.include_router(week8_router)
+
+# Week 10 endpoints (offload lab)
+from w10_router import router as w10_router
+app.include_router(w10_router)
